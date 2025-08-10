@@ -2,8 +2,11 @@
 
 <body>
     <div class="book-container">
-        <div>
+        <div class="book-paper">
             <h1>Guestbook</h1>
+        </div>
+        <div class="book-paper">
+            <h1>Here</h1>
         </div>
     </div>
     <script src="scripts/index.js" type="module"></script>

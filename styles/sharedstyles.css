@@ -21,8 +21,17 @@ body {
 
 .book-container {
   background-color: var(--brown-color);
-  color: white;
   padding: 20px;
   border-radius: 10px;
   display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.book-paper {
+  background-color: var(--grey-color);
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
 }
