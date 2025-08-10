@@ -2,14 +2,21 @@
 
 <body>
     <div class="book-container">
-        <div class="book-paper">
+        <div class="book-paper paper-shadow-left">
+            <h1>Welcome to My Guestbook</h1>
             <p>
-                Welcome to the Guestbook! Please leave your comments below
+                You can write a message or explore what others have written.
+            </p>
         </div>
-        <div class="book-paper">
-            <h1>Here</h1>
+        <div class="book-paper paper-shadow-right">
+            <h1>About</h1>
+            <p class="about-description">
+                This Dynamic Guestbook is a simple web application built using PHP, HTML, and CSS. Visitors can write a message and read messages left by others. </br></br>
+                I created this project to practice my PHP basics, including working with forms, handling data, and displaying content dynamically.
+            </p>
         </div>
     </div>
+
     <script src="scripts/index.js" type="module"></script>
 </body>
 
