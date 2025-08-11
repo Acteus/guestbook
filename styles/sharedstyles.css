@@ -17,6 +17,13 @@
 body {
   background-color: var(--green-color);
   font-family: var(--custom-font);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 
 .book-container {
@@ -28,6 +35,8 @@ body {
   align-items: center;
   gap: 5px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .paper-shadow-right {
@@ -43,8 +52,39 @@ body {
   padding: 20px;
   border-radius: 10px;
   text-align: center;
+  width: 450px;
+  height: 450px;
 }
 
 .about-description {
   text-align: justify;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 20px;
+  width: 500px;
+  margin: 0 auto;
+}
+
+nav li {
+  color: var(--grey-color);
+}
+
+nav a {
+  color: var(--grey-color);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: white;
 }
