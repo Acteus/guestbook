@@ -94,3 +94,16 @@ nav a {
 nav a:hover {
   color: white;
 }
+
+.paper-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.paper-content h1 {
+  margin-bottom: 10px;
+}
