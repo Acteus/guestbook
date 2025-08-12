@@ -1,3 +1,5 @@
 <?php
 
-require('controllers/write.php');
+require('router.php');
+
+
