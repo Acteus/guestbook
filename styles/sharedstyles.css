@@ -107,3 +107,16 @@ nav a:hover {
 .paper-content h1 {
   margin-bottom: 10px;
 }
+
+.my-name a {
+  text-decoration: none;
+  color: black;
+}
+
+.my-name {
+  margin-top: 10px;
+}
+
+.my-name:hover a {
+  color: var(--brown-color);
+}
