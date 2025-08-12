@@ -1,3 +1,3 @@
 <?php
 
-require('controllers/home.php');
+require('controllers/write.php');
