@@ -1,5 +1,5 @@
 <?php
 
-$pageTitle = "Guestbook";
+$documentTitle = "Guestbook";
 
-require('views/home.view.php');
+require('controllers/write.php');
