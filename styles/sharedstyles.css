@@ -18,11 +18,11 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: var(--custom-font);
 }
 
 body {
   background-color: var(--green-color);
-  font-family: var(--custom-font);
   margin: 0;
   padding: 0;
   min-height: 100vh;
@@ -124,8 +124,13 @@ nav a:hover {
   resize: none;
 }
 
-small {
-  margin-top: 5px;
+.warning {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.message-form {
+  width: 90%;
 }
 
 .message-form label {
@@ -151,4 +156,19 @@ small {
 
 .my-name:hover a {
   color: var(--brown-color);
+}
+
+button {
+  background-color: var(--brown-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: fit-content;
+}
+
+button:hover {
+  background-color: var(--green-color);
 }
