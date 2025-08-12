@@ -23,13 +23,7 @@
     </div>
 
 
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Write Message</a></li>
-            <li><a href="#">View Messages</a></li>
-        </ul>
-    </nav>
+    <?php require('views/partials/nav.php') ?>
 
     <script src="scripts/index.js" type="module"></script>
 </body>

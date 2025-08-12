@@ -2,4 +2,4 @@
 
 $pageTitle = "Guestbook";
 
-require ('views/index.view.php');
+require('views/home.view.php');

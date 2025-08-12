@@ -4,5 +4,5 @@
 
 </body>
 
-
+<?php require('views/partials/nav.php'); ?>
 <?php require('views/partials/footer.php'); ?>
