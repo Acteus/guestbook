@@ -3,12 +3,7 @@
 <body>
     <div class="book-container">
         <div class="book-paper paper-shadow-left">
-            <div class="paper-content">
-                <h1>Welcome to My Guestbook</h1>
-                <p>
-                    You can write a message or explore what others have written.
-                </p>
-            </div>
+           <?php require('views/partials/left-page.php'); ?>
         </div>
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
