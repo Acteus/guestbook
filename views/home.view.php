@@ -20,8 +20,6 @@
 
 
     <?php require('views/partials/nav.php') ?>
-
-    <script src="scripts/index.js" type="module"></script>
 </body>
 
 
