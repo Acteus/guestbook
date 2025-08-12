@@ -7,9 +7,15 @@
         </div>
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
-
+                <form class="message-form">
+                    <h2>Say Hello!</h2>
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" required>
+                    <label for="message">Message:</label>
+                    <textarea name="message" required></textarea>
+                </form>
+                <small>Avoid using offensive language</small>
             </div>
-
         </div>
     </div>
 
