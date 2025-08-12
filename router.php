@@ -1,6 +1,13 @@
 <?php
 $uri = parse_url($_SERVER['REQUEST_URI'])['path'];
 
+// Remove the /guestbook prefix to match our routes
+$uri = str_replace('/guestbook', '', $uri);
+// Handle empty URI or just '/' 
+if ($uri === '' || $uri === '/') {
+    $uri = '/';
+}
+
 $routes =
     [
         '/' => 'controllers/home.php',
