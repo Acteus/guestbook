@@ -17,11 +17,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $user = $db->query($findUserQuery, [':username' => $username])->fetch();
 
             if ($user && password_verify($password, $user['password'])) {
-                // password is correct - sign in the user
                 $_SESSION['user'] = $username;
                 $_SESSION['user_id'] = $user['id'];
-
-                // redirect back to write page
+                
                 header('Location: /guestbook/');
                 exit;
             } else {
