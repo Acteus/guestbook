@@ -2,7 +2,7 @@
 
 $documentTitle = "Sign Up";
 $pageTitle = "Sign Up";
-$pageDescription = "Create a new account";
+$pageDescription = "Create an account to be able to leave a message in the guestbook.";
 $error = "";
 
 // If it's a POST request, process the signup
