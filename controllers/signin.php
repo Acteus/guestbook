@@ -26,15 +26,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             } else {
                 $error = "Invalid username or password";
-                require('../views/write.view.php');
+                header('Location: /guestbook/write');
             }
         } catch (PDOException $e) {
             $error = "Error: " . $e->getMessage();
-            require('../views/write.view.php');
+            header('Location: /guestbook/write');
         }
     } else {
         $error = "Please enter both username and password";
-        require('../views/write.view.php');
+        header('Location: /guestbook/write');
     }
 } else {
     require('../views/write.view.php');

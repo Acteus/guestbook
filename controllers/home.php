@@ -1,6 +1,5 @@
 <?php
 
-
 $user = $_SESSION['user'] ?? null;
 
 $documentTitle = "Home";
