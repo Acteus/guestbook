@@ -1,6 +1,4 @@
 <?php
-session_start();
-
 // connect to database
 require '../Database.php';
 $config = require('../config.php');
@@ -8,6 +6,7 @@ $db = new Database($config['database']);
 
 $username = $_POST['username'] ?? '';
 $password = $_POST['password'] ?? '';
+
 
 if ($username && $password) {
     // check if user exists in database
