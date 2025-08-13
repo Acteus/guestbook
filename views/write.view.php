@@ -8,8 +8,11 @@
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
                 <?php require('views/partials/checkIfSignIn.php'); ?>
+                <p><?= $error ?></p>
             </div>
+
         </div>
+
     </div>
 
 

@@ -3,6 +3,7 @@
 $documentTitle = "Write Message";
 $pageTitle = "Write a Message";
 $pageDescription = "Share your thoughts and messages with others";
+$error = "";
 
 require('views/write.view.php');
 

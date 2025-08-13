@@ -7,5 +7,3 @@
     <textarea name="message" id="message" required></textarea>
     <button type="submit">Submit Message</button>
 </form>
-
-<button class="sign-out-btn" >Sign out</button>

@@ -3,6 +3,7 @@
 $documentTitle = "Sign Up";
 $pageTitle = "Sign Up";
 $pageDescription = "Create a new account";
+$error = "";
 
 // If it's a POST request, process the signup
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -22,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $userExists = $db->query($checkUserQuery, [':username' => $username])->fetchColumn();
 
             if ($userExists > 0) {
-                echo "Username already exists. Please choose a different one.";
+                $error = "Username already exists. Please choose a different one.";
             } else {
                 // Create new user
                 $createUserQuery = 'INSERT INTO users (username, password) VALUES (:username, :password)';
@@ -43,10 +44,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
         } catch (PDOException $e) {
-            echo "Error: " . $e->getMessage();
+            $error = "Error: " . $e->getMessage();
         }
     } else {
-        echo "Please enter both username and password";
+        $error = "Please enter both username and password";
     }
 } else {
     // If it's a GET request, show the signup form

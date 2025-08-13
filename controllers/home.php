@@ -7,7 +7,7 @@ $documentTitle = "Home";
 if ($user) {
     $pageTitle = "Welcome back, " . htmlspecialchars($user) . " ✒️";
 } else {
-    $pageTitle = "Welcome to My Guestbook";
+    $pageTitle = "Welcome to My Guestbook ✒️";
 }
 $pageDescription = "You can write a message or explore what others have written";
 
