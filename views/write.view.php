@@ -7,7 +7,7 @@
         </div>
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
-                
+                <?php require('views/partials/checkIfSignIn.php'); ?>
             </div>
         </div>
     </div>
