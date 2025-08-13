@@ -5,6 +5,7 @@ $pageTitle = "Write a Message";
 $pageDescription = "Share your thoughts and messages with others";
 $error = "";
 
+
 require('views/write.view.php');
 
 // connect to the database and excute a query (new version of the code)

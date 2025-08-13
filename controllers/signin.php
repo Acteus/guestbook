@@ -1,5 +1,4 @@
 <?php
-
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     session_start();
     // connect to database
@@ -27,13 +26,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             } else {
                 $error = "Invalid username or password";
+                require('../views/write.view.php');
             }
         } catch (PDOException $e) {
             $error = "Error: " . $e->getMessage();
+            require('../views/write.view.php');
         }
     } else {
         $error = "Please enter both username and password";
+        require('../views/write.view.php');
     }
 } else {
-    require('write.php');
+    require('../views/write.view.php');
 }

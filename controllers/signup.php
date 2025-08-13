@@ -51,5 +51,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 } else {
     // If it's a GET request, show the signup form
-    require('views/signup.view.php');
+    require('../views/signup.view.php');
 }
