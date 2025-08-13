@@ -172,3 +172,8 @@ button {
 button:hover {
   background-color: var(--green-color);
 }
+
+.sign-in-btn a {
+  color: white;
+  text-decoration: none;
+}

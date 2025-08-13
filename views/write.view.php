@@ -3,7 +3,14 @@
 <body>
     <div class="book-container">
         <div class="book-paper paper-shadow-left">
-            <?php require('views/partials/left-page.php'); ?>
+            <div class="paper-content">
+                <h1><?= $pageTitle ?></h1>
+                <p>
+                    <?= $pageDescription ?>
+                </p>
+                <p>In order to leave a message, you need to</p>
+                <button class='sign-in-btn'><a href="/guestbook/signin">Sign In</a></button>
+            </div>
         </div>
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
@@ -16,7 +23,6 @@
                     <textarea name="message" id="message" required></textarea>
                     <button type="submit">Submit Message</button>
                 </form>
-
             </div>
         </div>
     </div>

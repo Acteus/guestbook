@@ -13,6 +13,7 @@ $routes =
         '/' => 'controllers/home.php',
         '/write' => 'controllers/write.php',
         '/view' => 'controllers/view.php',
+        '/signin' => 'controllers/signin.php',
     ];
 
 
