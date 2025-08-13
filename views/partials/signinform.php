@@ -1,10 +1,13 @@
 <form class='sign-in-form' method="POST" action="controllers/signin.php">
     <h2>Sign In</h2>
-    <label for="email">Username: </label>
-    <input type="email" name="email" id="email" required>
+    <label for="username">Username: </label>
+    <input type="text" name="username" id="username" required>
     <label for="password">Password:</label>
     <input type="password" name="password" id="password" required>
     <button type="submit">Sign In</button>
 </form>
 
-<p style="margin-top: 10px;">Please sign in to leave a message</p>
+<div style="margin-top: 15px;">
+    <p>Please sign in to leave a message</p>
+    <p>Don't have an account? <a href="/guestbook/signup">Sign up</a></p>
+</div>
