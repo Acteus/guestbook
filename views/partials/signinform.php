@@ -6,3 +6,5 @@
     <input type="password" name="password" id="password" required>
     <button type="submit">Sign In</button>
 </form>
+
+<p style="margin-top: 10px;">Please sign in to leave a message</p>
