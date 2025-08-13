@@ -106,7 +106,9 @@ nav a:hover {
 
 .message-form input,
 .message-form label,
-.message-form textarea {
+.message-form textarea,
+.sign-in-form label,
+.sign-in-form input {
   font-size: 17px;
   border-radius: 5px;
   padding: 10px;
@@ -114,7 +116,8 @@ nav a:hover {
 }
 
 .message-form textarea,
-.message-form input {
+.message-form input,
+.sign-in-form input {
   border: 1px solid var(--brown-color);
   background-color: var(--grey-color);
 }
@@ -129,15 +132,14 @@ nav a:hover {
   font-size: 14px;
 }
 
-.message-form {
+.message-form,
+.sign-in-form {
   width: 90%;
 }
 
-.message-form label {
+.message-form label,
+.sign-in-form label {
   margin-top: 10px;
-}
-
-.message-form label {
   display: block;
 }
 
