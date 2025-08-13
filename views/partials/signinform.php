@@ -1,4 +1,4 @@
-<form class='sign-in-form'>
+<form class='sign-in-form' method="POST" action="controllers/signin.php">
     <h2>Sign In</h2>
     <label for="email">Username: </label>
     <input type="email" name="email" id="email" required>
