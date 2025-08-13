@@ -7,7 +7,7 @@
     <button type="submit">Sign In</button>
 </form>
 
-<div style="margin-top: 15px;">
+<div class="sign-in-below-text">
     <p>Please sign in to leave a message</p>
     <p>Don't have an account? <a href="/guestbook/signup">Sign up</a></p>
 </div>

@@ -184,3 +184,12 @@ button:hover {
   color: white;
   text-decoration: none;
 }
+
+.sign-in-below-text {
+  margin-top: 15px;
+}
+
+.sign-in-below-text a {
+  text-decoration: none;
+  color: var(--green-color);
+}
