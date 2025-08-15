@@ -10,4 +10,4 @@ if ($user) {
 }
 $pageDescription = "You can write a message or explore what others have written";
 
-require('views/home.view.php');
+require(__DIR__ . '/../views/home.view.php');

@@ -9,8 +9,8 @@ $error = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     session_start();
     // Connect to database
-    require '../Database.php';
-    $config = require('../config.php');
+    require __DIR__ . '/../Database.php';
+    $config = require(__DIR__ . '/../config.php');
     $db = new Database($config['database']);
 
     $username = $_POST['username'] ?? '';
@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             if ($userExists > 0) {
                 $error = "Username already exists. Please choose a different one.";
             } else {
-          
+
                 $createUserQuery = 'INSERT INTO users (username, password) VALUES (:username, :password)';
                 $db->query($createUserQuery, [
                     ':username' => $username,
@@ -48,5 +48,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = "Please enter both username and password";
     }
 } else {
-    require('views/signup.view.php');
+    require(__DIR__ . '/../views/signup.view.php');
 }
