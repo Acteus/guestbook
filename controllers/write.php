@@ -4,6 +4,7 @@ $documentTitle = "Write Message";
 $pageTitle = "Write a Message";
 $pageDescription = "Share your thoughts and messages with others";
 $error = "";
+$username = "";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     session_start();
@@ -12,7 +13,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $config = require('../config.php');
     $db = new Database($config['database']);
 
-    $name = $_POST['name'] ?? '';
+    $statement = $db->query('SELECT username FROM users WHERE id = :user_id', [':user_id' => $_SESSION['user_id']]);
+    $username = $statement->fetchColumn();
+
     $message = $_POST['message'] ?? '';
 
     if ($name && $message) {
@@ -21,7 +24,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         try {
             $db->query($insertMessageQuery, [
                 ':user_id' => $_SESSION['user_id'],
-                ':name' => $name,
+                ':name' => $username,
                 ':message' => $message
             ]);
 
