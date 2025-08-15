@@ -4,6 +4,7 @@ $documentTitle = "Sign Up";
 $pageTitle = "Sign Up";
 $pageDescription = "Create an account to be able to leave a message in the guestbook.";
 $error = "";
+unset($_SESSION['signup_error']);
 $error = $_SESSION['signup_error'] ?? '';
 
 // If it's a POST request, process the signup
