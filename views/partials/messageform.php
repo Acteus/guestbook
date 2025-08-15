@@ -1,4 +1,4 @@
-<form class="message-form">
+<form class="message-form" method="POST" action="controllers/write.php">
     <h2>Say Hello!</h2>
     <label for="name">Name:</label>
     <input type="text" name="name" id="name" required>
