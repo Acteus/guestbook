@@ -208,13 +208,17 @@ button:hover {
   max-height: 350px;
   overflow-y: auto;
   padding-right: 10px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
 }
 
 .message-card {
   background-color: #f5f5f5;
   border-left: 4px solid var(--brown-color);
   margin-bottom: 15px;
-  padding: 15px;
+  padding: 3px 10px 3px 10px;
   border-radius: 5px;
 }
 

@@ -9,7 +9,7 @@ $username = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // connect to the database and excute a query (new version of the code)
     require '../Database.php';
-    $config = require('../config.php');
+    $config = require '../config.php';
     $db = new Database($config['database']);
 
     if (!isset($_SESSION['user_id'])) {

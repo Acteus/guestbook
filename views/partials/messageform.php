@@ -5,5 +5,3 @@
     <textarea name="message" id="message" required></textarea>
     <button type="submit">Submit Message</button>
 </form>
-
-<p style="margin-top: 10px"><?= $error; ?></p>
