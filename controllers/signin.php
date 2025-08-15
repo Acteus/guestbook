@@ -6,8 +6,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $config = require(__DIR__ . '/../config.php');
     $db = new Database($config['database']);
 
-    $username = $_POST['username'] ?? '';
-    $password = $_POST['password'] ?? '';
+    $username = trim($_POST['username'] ?? '');
+    $password = trim($_POST['password'] ?? '');
 
     if ($username && $password) {
         // check if user exists in database
@@ -23,16 +23,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 header('Location: /guestbook/');
                 exit;
             } else {
-                $error = "Invalid username or password";
+                $_SESSION['login_error'] = "Invalid username or password";
                 header('Location: /guestbook/write');
+                exit;
             }
         } catch (PDOException $e) {
-            $error = "Error: " . $e->getMessage();
+            $_SESSION['login_error'] = $e->getMessage();
             header('Location: /guestbook/write');
+            exit;
         }
     } else {
-        $error = "Please enter both username and password";
+        $_SESSION['login_error'] = "Please enter both username and password";
         header('Location: /guestbook/write');
+        exit;
     }
 } else {
     require(__DIR__ . '/../views/write.view.php');

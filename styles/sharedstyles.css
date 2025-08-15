@@ -212,7 +212,8 @@ button:hover {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  gap: 30px;
+  width: fit-content;
+  flex-wrap: wrap;
 }
 
 .message-card {

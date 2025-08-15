@@ -4,7 +4,8 @@
 $documentTitle = "Write Message";
 $pageTitle = "Write a Message";
 $pageDescription = "Share your thoughts and messages with others";
-$error = "";
+$error = $_SESSION['login_error'] ?? '';
+unset($_SESSION['login_error']);
 $username = "";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
