@@ -46,7 +46,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = "Please fill in the message field";
     }
 
-    // Show error view if we get here
     require(__DIR__ . '/../views/write-with-error.view.php');
 } else {
     require(__DIR__ . '/../views/write.view.php');
