@@ -4,7 +4,7 @@ A simple PHP guestbook web application with user authentication, and message pos
 
 ---
 
-**Note:** This project was created as practice for my PHP basics 📖
+> **Note:** This project was created as practice for my PHP basics 📖
 
 Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL environment.
 
