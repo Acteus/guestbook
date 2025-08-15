@@ -7,3 +7,5 @@
     <textarea name="message" id="message" required></textarea>
     <button type="submit">Submit Message</button>
 </form>
+
+<p><?= $error; ?></p>

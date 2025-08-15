@@ -1,7 +1,7 @@
 <?php
 
 if (isset($_SESSION['user'])) {
-    require('views/partials/messageform.php');
+    require('messageform.php');
 } else {
-    require('views/partials/signinform.php');
+    require('signinform.php');
 }

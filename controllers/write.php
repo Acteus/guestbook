@@ -8,23 +8,30 @@ $error = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     session_start();
     // connect to the database and excute a query (new version of the code)
-    require 'Database.php';
-    $config = require('config.php');
+    require '../Database.php';
+    $config = require('../config.php');
     $db = new Database($config['database']);
 
     $name = $_POST['name'] ?? '';
     $message = $_POST['message'] ?? '';
 
     if ($name && $message) {
-        $insertMessageQuery = 'INSERT INTO messages (name, message) VALUES (:name, :message)';
-        $db->query($insertMessageQuery, [
-            ':name' => $name,
-            ':message' => $message
-        ]);
+        $insertMessageQuery = 'INSERT INTO messages (user_id, name, message) VALUES (:user_id, :name, :message)';
+
         try {
+            $db->query($insertMessageQuery, [
+                ':user_id' => $_SESSION['user_id'],
+                ':name' => $name,
+                ':message' => $message
+            ]);
+
+            header('Location: /guestbook/view');
+            exit;
         } catch (PDOException $e) {
             $error = "Error: " . $e->getMessage();
         }
+    } else {
+        $error = "Please fill in both name and message fields";
     }
 } else {
     require('views/write.view.php');
