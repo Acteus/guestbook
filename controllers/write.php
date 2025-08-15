@@ -7,18 +7,23 @@ $error = "";
 $username = "";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    session_start();
     // connect to the database and excute a query (new version of the code)
     require '../Database.php';
     $config = require('../config.php');
     $db = new Database($config['database']);
+
+    if (!isset($_SESSION['user_id'])) {
+        $error = "You must be logged in to post a message";
+        require('views/write.view.php');
+        return;
+    }
 
     $statement = $db->query('SELECT username FROM users WHERE id = :user_id', [':user_id' => $_SESSION['user_id']]);
     $username = $statement->fetchColumn();
 
     $message = $_POST['message'] ?? '';
 
-    if ($name && $message) {
+    if ($username && $message) {
         $insertMessageQuery = 'INSERT INTO messages (user_id, name, message) VALUES (:user_id, :name, :message)';
 
         try {
@@ -34,8 +39,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $error = "Error: " . $e->getMessage();
         }
     } else {
-        $error = "Please fill in both name and message fields";
+        $error = "Please fill in the message field";
     }
+
+    require('views/write.view.php');
 } else {
     require('views/write.view.php');
 }

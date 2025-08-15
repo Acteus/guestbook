@@ -6,4 +6,4 @@
     <button type="submit">Submit Message</button>
 </form>
 
-<p><?= $error; ?></p>
+<p style="margin-top: 10px"><?= $error; ?></p>
