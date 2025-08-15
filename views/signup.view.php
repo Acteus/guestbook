@@ -8,6 +8,11 @@
         <div class="book-paper paper-shadow-right">
             <div class="paper-content">
                 <?php require('views/partials/signupform.php'); ?>
+                <?php if (isset($error) && !empty($error)): ?>
+                    <div class="error-message">
+                        <?= htmlspecialchars($error) ?>
+                    </div>
+                <?php endif; ?>
             </div>
         </div>
     </div>

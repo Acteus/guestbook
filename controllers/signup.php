@@ -4,6 +4,7 @@ $documentTitle = "Sign Up";
 $pageTitle = "Sign Up";
 $pageDescription = "Create an account to be able to leave a message in the guestbook.";
 $error = "";
+$error = $_SESSION['signup_error'] ?? '';
 
 // If it's a POST request, process the signup
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -24,7 +25,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $userExists = $db->query($checkUserQuery, [':username' => $username])->fetchColumn();
 
             if ($userExists > 0) {
-                $error = "Username already exists. Please choose a different one.";
+                $_SESSION['signup_error'] = "Username already exists. Please choose a different one.";
+                header('Location: /guestbook/signup');
+                exit;
             } else {
 
                 $createUserQuery = 'INSERT INTO users (username, password) VALUES (:username, :password)';
@@ -38,14 +41,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $newUserId = $db->connection->lastInsertId();
                 $_SESSION['user_id'] = $newUserId;
 
-                header('Location: /guestbook/write');
+                header('Location: /guestbook/');
                 exit;
             }
         } catch (PDOException $e) {
-            $error = "Error: " . $e->getMessage();
+            $_SESSION['signup_error'] = "Error: " . $e->getMessage();
+            header('Location: /guestbook/signup');
+            exit;
         }
     } else {
-        $error = "Please enter both username and password";
+        $_SESSION['signup_error'] = "Please enter both username and password";
+        header('Location: /guestbook/signup');
+        exit;
     }
 } else {
     require(__DIR__ . '/../views/signup.view.php');

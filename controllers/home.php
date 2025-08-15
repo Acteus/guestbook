@@ -4,7 +4,7 @@ $user = $_SESSION['user'] ?? null;
 
 $documentTitle = "Home";
 if ($user) {
-    $pageTitle = "Welcome back, " . htmlspecialchars($user) . "✒️";
+    $pageTitle = "Welcome " . htmlspecialchars($user) . "✒️";
 } else {
     $pageTitle = "Welcome to My Guestbook ✒️";
 }
