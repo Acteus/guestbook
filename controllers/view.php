@@ -13,4 +13,4 @@ $db = new Database($config['database']);
 $showAllMessageQuery = 'SELECT * FROM messages ORDER BY id DESC';
 $userMessages = $db->query($showAllMessageQuery)->fetchAll();
 
-require('../views/view-message.view.php');
+require('views/view-message.view.php');
