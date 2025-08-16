@@ -11,6 +11,10 @@ A digital guestbook that brings the nostalgic feel of paper guest books to the w
 
 Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL environment.
 
+## 🎥 Demo
+
+[Watch the demo video here!](https://drive.google.com/file/d/1FNYyTmZ8nr_f8XvzaisZP3w_BQEzeVsP/view?usp=sharing)
+
 ## Features
 
 - **Secure Authentication** - Password hashing and session management
