@@ -223,6 +223,7 @@ button:hover {
   margin-bottom: 15px;
   padding: 3px 10px 3px 10px;
   border-radius: 5px;
+  width: 300px
 }
 
 .message-card h4 {
@@ -249,3 +250,5 @@ button:hover {
   gap: 20px;
   align-items: center;
 }
+
+

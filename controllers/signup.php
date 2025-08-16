@@ -7,7 +7,6 @@ $error = "";
 unset($_SESSION['signup_error']);
 $error = $_SESSION['signup_error'] ?? '';
 
-// If it's a POST request, process the signup
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     session_start();
     // Connect to database

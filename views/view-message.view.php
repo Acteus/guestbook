@@ -17,22 +17,21 @@
                             <div class="message-card">
                                 <h4><?= htmlspecialchars($message['name']) ?></h4>
                                 <p class="message-text"><?= htmlspecialchars($message['message']) ?></p>
-                                <small class="message-date">
-                                    <?= isset($message['created_at']) ? date('M j, Y g:i A', strtotime($message['created_at'])) : 'Recently' ?>
-                                </small>
+
                                 <div class="message-action">
                                     <?php if ($userId === $message['user_id']): ?>
                                         <form action="controllers/delete.php" method="POST">
                                             <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
                                             <button type="submit" class="delete-button">Delete</button>
                                         </form>
-                                        <form action="controllers/edit.php" method="POST">
-                                            <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
-                                            <button type="submit" class="edit-button">Edit</button>
-                                        </form>
+                                       
                                     <?php endif; ?>
                                 </div>
+                                <small class="message-date">
+                                    <?= isset($message['created_at']) ? date('M j, Y g:i A', strtotime($message['created_at'])) : 'Recently' ?>
+                                </small>
                             </div>
+
                         <?php endforeach; ?>
                     </div>
                 <?php endif; ?>

@@ -18,7 +18,6 @@ $routes =
         '/signup' => 'controllers/signup.php',
         '/signout' => 'controllers/signout.php',
         '/delete' => 'controllers/messages/delete.php',
-        '/edit' => 'controllers/messages/edit.php'
     ];
 
 
