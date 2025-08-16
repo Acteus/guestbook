@@ -26,9 +26,11 @@
                                         </form>
                                         <div class="edit-message">
                                             <form action="controllers/edit.php" method="POST">
+                                                <div>
+                                                    <input type="text" placeholder="Edit your message" name="updated-message" value="<?= htmlspecialchars($message['message']) ?>"></input>
+                                                </div>
                                                 <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
-                                                <input type="text" placeholder="Edit your message" name="updated-message" value="<?= htmlspecialchars($message['message']) ?>"></input>
-                                                <button type="submit" class="edit-button">Edit</button>
+                                                <div><button type="submit" class="edit-button">Edit</button></div>
                                             </form>
                                         </div>
 
