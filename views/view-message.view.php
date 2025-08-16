@@ -19,7 +19,7 @@
                                 <p class="message-text"><?= htmlspecialchars($message['message']) ?></p>
 
                                 <div class="message-action">
-                                    <?php if ($userId == $message['user_id']): ?>
+                                    <?php if ((int)$userId === $message['user_id']): ?>
                                         <form action="controllers/delete.php" method="POST">
                                             <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
                                             <button type="submit" class="delete-button">Delete</button>

@@ -5,8 +5,6 @@ $pageTitle = "View Message";
 $pageDescription = "Here’s what other visitors have shared";
 $userId = $_SESSION['user_id'] ?? null;
 
-
-
 // connect to the database and excute a query (new version of the code)
 
 require __DIR__ . '/../Database.php';
