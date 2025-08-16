@@ -1,12 +1,12 @@
 # ✒️ Guestbook
 
-A digital guestbook that brings the nostalgic feel of paper guest books to the web! Complete with user authentication, message posting, and a beautiful book-themed interface.
+A simple digital PHP guestbook web application with user authentication, and message posting
 
 ---
 
-> **Note:** This is my first project in PHP! Created as practice for learning PHP basics 📖
+> **Note:** This is my first project in PHP! Created as practice for learning PHP basics 
 >
-> **Personal Challenge:** Built entirely without JavaScript - pure PHP/HTML/CSS only! 🚀  
+> **Personal Challenge:** Built entirely without JavaScript - pure PHP/HTML/CSS only!  
 > _(The UI isn't perfect, but that's part of the learning journey)_
 
 Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL environment.
