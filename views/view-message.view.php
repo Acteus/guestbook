@@ -24,6 +24,14 @@
                                             <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
                                             <button type="submit" class="delete-button">Delete</button>
                                         </form>
+                                        <div class="edit-message">
+                                            <form action="controllers/edit.php" method="POST">
+                                                <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
+                                                <input type="text" placeholder="Edit your message" name="message" value="<?= htmlspecialchars($message['message']) ?>"></input>
+                                                <button type="submit" class="edit-button">Edit</button>
+                                            </form>
+                                        </div>
+
                                     <?php endif; ?>
                                 </div>
                                 <small class="message-date">
