@@ -24,7 +24,6 @@
                                             <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
                                             <button type="submit" class="delete-button">Delete</button>
                                         </form>
-                                       
                                     <?php endif; ?>
                                 </div>
                                 <small class="message-date">
