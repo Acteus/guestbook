@@ -15,6 +15,15 @@ Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL en
 
 [Watch the demo video here!](https://drive.google.com/file/d/1FNYyTmZ8nr_f8XvzaisZP3w_BQEzeVsP/view?usp=sharing)
 
+## 🛠️ Tech Stack
+
+- **Backend:** PHP 8.x
+- **Database:** MySQL with PDO
+- **Frontend:** HTML5, CSS3
+- **Typography:** KyivTypeSerif custom font
+- **Development:** Laragon (Apache + MySQL)
+- **Architecture:** MVC pattern with custom routing
+
 ## Features
 
 - **Secure Authentication** - Password hashing and session management
