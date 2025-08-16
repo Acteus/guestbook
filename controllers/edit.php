@@ -9,6 +9,7 @@ $messageId = $_POST['message_id'] ?? null;
 $updatedMessage = $_POST['updated-message'] ?? null;
 
 if ($messageId && $updatedMessage) {
+    session_start();
     $db->query('UPDATE messages SET message = :message WHERE id = :id', [
         'message' => $updatedMessage,
         'id' => $messageId

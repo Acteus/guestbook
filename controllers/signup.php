@@ -39,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['user'] = $username;
 
                 $newUserId = $db->connection->lastInsertId();
-                $_SESSION['user_id'] = $newUserId;
+                $_SESSION['user_id'] = (int)$newUserId;
 
                 header('Location: /guestbook/');
                 exit;

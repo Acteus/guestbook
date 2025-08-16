@@ -8,6 +8,7 @@ $db = new Database($config['database']);
 $messageId = $_POST['message_id'] ?? null;
 
 if ($messageId) {
+    session_start();
     $db->query('DELETE FROM messages WHERE id = :id', ['id' => $messageId]);
     header('Location: /guestbook/view');
     exit;
