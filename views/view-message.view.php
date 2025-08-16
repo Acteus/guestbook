@@ -27,7 +27,7 @@
                                         <div class="edit-message">
                                             <form action="controllers/edit.php" method="POST">
                                                 <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
-                                                <input type="text" placeholder="Edit your message" name="message" value="<?= htmlspecialchars($message['message']) ?>"></input>
+                                                <input type="text" placeholder="Edit your message" name="updated-message" value="<?= htmlspecialchars($message['message']) ?>"></input>
                                                 <button type="submit" class="edit-button">Edit</button>
                                             </form>
                                         </div>
