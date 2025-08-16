@@ -4,7 +4,10 @@ A digital guestbook that brings the nostalgic feel of paper guest books to the w
 
 ---
 
-> **Note:** This project was created as practice for my PHP basics 📖  
+> **Note:** This is my first project in PHP! Created as practice for learning PHP basics 📖
+>
+> **Personal Challenge:** Built entirely without JavaScript - pure PHP/HTML/CSS only! 🚀  
+> _(The UI isn't perfect, but that's part of the learning journey)_
 
 Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL environment.
 
@@ -15,7 +18,7 @@ Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL en
 - **Edit & Delete** - Users can manage their own messages
 - **Book Theme** - Styled like real paper pages with elegant shadows
 - **Custom Typography** - Beautiful KyivTypeSerif font
--  **Secure Backend** - PDO prepared statements and proper error handling
+- **Secure Backend** - PDO prepared statements and proper error handling
 
 ## Perfect For
 
