@@ -4,7 +4,7 @@ A simple digital PHP guestbook web application with user authentication, and mes
 
 ---
 
-> **Note:** This is my first project in PHP! Created as practice for learning PHP basics 
+> **Note:** This is my first project in PHP! Created as practice for learning PHP basics
 >
 > **Personal Challenge:** Built entirely without JavaScript - pure PHP/HTML/CSS only!  
 > _(The UI isn't perfect, but that's part of the learning journey)_
@@ -15,7 +15,7 @@ Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL en
 
 [Watch the demo video here!](https://drive.google.com/file/d/1FNYyTmZ8nr_f8XvzaisZP3w_BQEzeVsP/view?usp=sharing)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** PHP 8.x
 - **Database:** MySQL with PDO
