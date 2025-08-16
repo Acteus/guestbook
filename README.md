@@ -1,26 +1,29 @@
-# ✒️ Guestbook 
+# ✒️ Guestbook
 
-A simple PHP guestbook web application with user authentication, and message posting
+A digital guestbook that brings the nostalgic feel of paper guest books to the web! Complete with user authentication, message posting, and a beautiful book-themed interface.
 
 ---
 
-> **Note:** This project was created as practice for my PHP basics 📖
+> **Note:** This project was created as practice for my PHP basics 📖  
 
 Developed locally using [Laragon](https://laragon.org/) for an easy PHP/MySQL environment.
 
 ## Features
 
-- User registration and login (with password hashing)
-- View messages
-- Post messages (only for logged-in users)
-- Error handling and form validation
-- Modern CSS styling with custom font and paper effect
+- **Secure Authentication** - Password hashing and session management
+- **Personal Messages** - Only logged-in users can leave their mark
+- **Edit & Delete** - Users can manage their own messages
+- **Book Theme** - Styled like real paper pages with elegant shadows
+- **Custom Typography** - Beautiful KyivTypeSerif font
+-  **Secure Backend** - PDO prepared statements and proper error handling
 
-## Usage
+## Perfect For
 
-- Register a new account to post messages.
-- View all messages on the view page.
-- Only logged-in users can post.
+- Learning PHP fundamentals
+- Understanding MVC architecture
+- Practicing database interactions
+- Building authentication systems
+- Creating beautiful, themed interfaces
 
 ## Security Notes
 
