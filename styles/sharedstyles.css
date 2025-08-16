@@ -242,3 +242,10 @@ button:hover {
   font-size: 12px;
   font-style: italic;
 }
+
+.message-action {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
