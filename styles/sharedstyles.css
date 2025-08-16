@@ -245,17 +245,19 @@ button:hover {
   align-items: center;
 }
 
-.edit-message form input {
+.edit-form input {
   margin-top: 5px;
   width: 100px;
   border-radius: 5px;
   padding: 0 3px;
+  height: 30px;
 }
 
-.edit-message {
+.edit-form {
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 20px
 }
 
 .message-action {
@@ -263,4 +265,5 @@ button:hover {
   justify-content: center;
   align-items: center;
   width: 100%;
+  gap: 10px;
 }
