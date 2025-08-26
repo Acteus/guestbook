@@ -17,12 +17,11 @@ $routes =
         '/signin' => 'controllers/signin.php',
         '/signup' => 'controllers/signup.php',
         '/signout' => 'controllers/signout.php',
-        '/delete' => 'controllers/messages/delete.php',
-        '/edit' => 'controllers/messages/edit.php'
+        '/delete' => 'controllers/delete.php',
+        '/edit' => 'controllers/edit.php'
     ];
 
-
-function routeToCountroller($uri, $routes)
+    function routeToController($uri, $routes)
 {
     if (array_key_exists($uri, $routes)) {
         require $routes[$uri];
@@ -32,4 +31,4 @@ function routeToCountroller($uri, $routes)
 };
 
 
-routeToCountroller($uri, $routes);
+routeToController($uri, $routes);

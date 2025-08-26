@@ -20,12 +20,12 @@
 
                                 <div class="message-action">
                                     <?php if ((int)$userId === $message['user_id']): ?>
-                                        <form action="controllers/delete.php" method="POST">
+                                        <form action="/guestbook/delete" method="POST">
                                             <input type="hidden" name="message_id" value="<?= $message['id'] ?>">
                                             <button type="submit" class="delete-button">Delete</button>
                                         </form>
                                         <div>
-                                            <form action="controllers/edit.php" method="POST" class="edit-form">
+                                            <form action="/guestbook/edit" method="POST" class="edit-form">
                                                 <div>
                                                     <input type="text" placeholder="Edit your message" name="updated-message" value="<?= htmlspecialchars($message['message']) ?>"></input>
                                                 </div>
